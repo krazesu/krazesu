@@ -10,3 +10,4 @@ Academic Projects
 
 Personal/Practice Projects
 - Pokedex Web App (ReactJS, HTML/CSS, API)
+- DoTo - A task management application (Java)
