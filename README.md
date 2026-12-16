@@ -12,11 +12,11 @@ Hi, I'm **Kriz Greg** (Kraze). I'm an aspiring software engineer with a growing 
 
 **Languages**<br>
 ![Java](https://img.shields.io/badge/Java-14171F?style=flat-square&logo=openjdk&logoColor=A5B4FC)
-![C++](https://img.shields.io/badge/C++-14171F?style=flat-square&logo=cplusplus&logoColor=A5B4FC)
-![Rust](https://img.shields.io/badge/Rust-14171F?style=flat-square&logo=rust&logoColor=A5B4FC)
 ![Python](https://img.shields.io/badge/Python-14171F?style=flat-square&logo=python&logoColor=A5B4FC)
 ![JavaScript](https://img.shields.io/badge/JavaScript-14171F?style=flat-square&logo=javascript&logoColor=A5B4FC)
 ![TypeScript](https://img.shields.io/badge/TypeScript-14171F?style=flat-square&logo=typescript&logoColor=A5B4FC)
+![C++](https://img.shields.io/badge/C++-14171F?style=flat-square&logo=cplusplus&logoColor=A5B4FC)
+![Rust](https://img.shields.io/badge/Rust-14171F?style=flat-square&logo=rust&logoColor=A5B4FC)
 
 **Interested in**<br>
 ![Fullstack development](https://img.shields.io/badge/Fullstack_Development-6366F1?style=flat-square)
