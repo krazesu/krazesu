@@ -28,15 +28,15 @@ Hi, I'm **Kriz Greg** (Kraze). I'm an aspiring software engineer with a growing 
 
 **Personal and practice**
 
-- [**Pokedex Web App**](https://github.com/YOUR-USERNAME/pokedex) ·  `NodeJS` `ExpressJS` `ReactJS` `HTML/CSS` `API`
-- [**DoTo**](https://github.com/YOUR-USERNAME/doto), a task management application · `Java` ![In development](https://img.shields.io/badge/in_development-F59E0B?style=flat-square)
+- [**Pokedex Web App**](https://github.com/krazesu/Pokraze-web-app) ·  `NodeJS` `ExpressJS` `ReactJS` `HTML/CSS` `API`
+- [**DoTo**](https://github.com/krazesu/DoTo), a task management application · `Java` ![In development](https://img.shields.io/badge/in_development-F59E0B?style=flat-square)
 
 **Academic**
 
-- [**LoRa Mesh Sensor Network**](https://github.com/YOUR-USERNAME/lora-mesh) · `C++` `Arduino` `Microcontroller Programming`
-- [**Partial WAV to FLAC Audio Converter**](https://github.com/YOUR-USERNAME/wav-to-flac) · `Rust` `DSA` `Encoding`
-- [**Image Steganography**](https://github.com/YOUR-USERNAME/image-steganography) · `Python` `Libraries`
-- [**Digital Mandala**](https://github.com/YOUR-USERNAME/digital-mandala) · `Python` `OOP` `DSA`
+- [**LoRa Mesh Sensor Network**](https://github.com/krazesu/LoRa-Mesh) · `C++` `Arduino` `Microcontroller Programming`
+- [**Partial WAV to FLAC Audio Converter**](https://github.com/krazesu/Audio-codec) · `Rust` `DSA` `Encoding`
+- [**Image Steganography**](https://github.com/krazesu/Image-steganography) · `Python` `Libraries`
+- [**Digital Mandala**](https://github.com/krazesu/Digital-Mandala) · `Python` `OOP` `DSA`
 
 ### Get in touch
 
