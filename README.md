@@ -3,7 +3,7 @@
 Hi, I'm **Kriz Greg** (Kraze). I'm an aspiring software engineer with a growing interest in embedded systems, data engineering, and cybersecurity. I like building things close to the hardware as well as on the web.
 
 <p align="center">
-  <a href="https://kriz-greg-portfolio.vercel.app/#projects">
+  <a href="https://kriz-greg-portfolio.vercel.app">
     <img src="https://img.shields.io/badge/🌐_VIEW_MY_PORTFOLIO-181717?style=for-the-badge" alt="View My Portfolio" />
   </a>
 </p>
